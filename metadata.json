@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Local & OCR",
+  "description": "Hybrid offline-first document scanner with 4-corner perspective correction, dual-mode OCR, searchable PDF/Excel export, and Google Drive AppData sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

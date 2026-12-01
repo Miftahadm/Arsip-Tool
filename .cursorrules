@@ -1,0 +1,16 @@
+# Cloud Local & OCR — AI & Engineering Rules (.cursorrules)
+
+1. **Google Drive Connection Verification (Mandatory)**
+   - Always verify active Google Drive authentication and API reachability (`verifyDriveConnection()`) before executing any sync, upload, or metadata mutation.
+   - Before any cloud merge or overwrite operation, create an automatic local backup snapshot (`createBackupSnapshot()`) and require explicit user confirmation via modal dialog. Never delete local records without an existing verified backup.
+
+2. **ES6+ & Tailwind CSS UI Standards**
+   - Write all frontend and backend modules in modern ES6+ TypeScript (`import`/`export`, `async`/`await`, strict typing).
+   - Style all UI components exclusively using Tailwind CSS utility classes (`@import "tailwindcss";`). Maintain single-elevation archival surfaces, zero-pill metadata typography, and tabular numerals for metrics.
+
+3. **Automatic Feature & Version Tracking (`VERSION_LOG.json`)**
+   - Every feature addition, schema change, or UI update must be logged automatically in `VERSION_LOG.json` and mirrored in `CHANGELOG.md` with semantic versioning, timestamp, and affected layers.
+
+4. **Offline-First Default Before Google OAuth**
+   - Offline mode MUST remain active by default upon initial launch and prior to explicit user consent via Google Sign-In OAuth.
+   - All scans, OCR extractions, and `system_settings` persist locally in SQLite (Capacitor native) / IndexedDB (Web) first, with cloud synchronization acting strictly as an opt-in backup layer.

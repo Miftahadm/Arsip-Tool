@@ -1,0 +1,42 @@
+{
+  "application": "ArsipTool",
+  "currentVersion": "1.3.1",
+  "updatedAt": "2026-11-30T20:33:00Z",
+  "history": [
+    {
+      "version": "1.3.1",
+      "date": "2026-11-30",
+      "layer": "Brand Identity & Stability",
+      "summary": "Rebranded visible application identity to ArsipTool with custom A-monogram archive scanner emblem and hardened Sentry DSN URL validation.",
+      "changes": [
+        "Updated appName to ArsipTool across server defaults, client syncSchema, index.html, and Capacitor config",
+        "Generated and applied custom ArsipTool logo asset",
+        "Added Sentry DSN URL validation and safe fallback initialization"
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-30",
+      "layer": "UI & Onboarding Experience",
+      "summary": "Added simple Indonesian Dashboard Overview explaining application purpose and every available feature with 4 visual guide illustrations.",
+      "changes": [
+        "Created DashboardOverview landing view with plain-language purpose, 3-step workflow, and 4 illustrated feature cards",
+        "Set Dasbor as default navigation landing view in TopBar and App.tsx",
+        "Updated Playwright E2E tests to cover dashboard overview and scanner navigation"
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-30",
+      "layer": "All 6 Production Layers",
+      "summary": "Added 4-corner perspective dewarp canvas, dual-mode Tesseract + Cloud Vision OCR, searchable invisible-text PDF export, Excel workbook export, safe backup-first Google Drive AppData sync, Sentry + Telegram monitoring, GitHub Releases APK distribution, and Admin UI console.",
+      "changes": [
+        "Implemented 2D homography solver for document perspective correction",
+        "Added searchable PDF layer via jsPDF and batch Excel export via SheetJS",
+        "Configured Google Drive AppData JSON sync with pre-sync local snapshot backup",
+        "Added server-side Admin authentication with Telegram alert after >3 failed logins",
+        "Added Jest unit/integration tests and Playwright E2E test suite"
+      ]
+    }
+  ]
+}
